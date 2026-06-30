@@ -1,0 +1,25 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -80 -112 -80 112 2
+LINE Normal -80 112 80 64 2
+LINE Normal 80 64 80 -64 2
+LINE Normal 80 -64 -80 -112 2
+LINE Normal -80 -112 -80 112 2
+LINE Normal -80 112 80 64 2
+LINE Normal 80 64 80 -64 2
+LINE Normal 80 -64 -80 -112 2
+LINE Normal -80 -112 -80 112 2
+LINE Normal -80 112 80 64 2
+TEXT 4 -60 Center 1 ANALOG MUX
+PIN -80 -32 LEFT 8
+PINATTR PinName In_0
+PINATTR SpiceOrder 1
+PIN -80 0 LEFT 8
+PINATTR PinName In_1
+PINATTR SpiceOrder 2
+PIN -80 32 LEFT 8
+PINATTR PinName S0
+PINATTR SpiceOrder 3
+PIN 80 0 RIGHT 8
+PINATTR PinName Vout
+PINATTR SpiceOrder 4

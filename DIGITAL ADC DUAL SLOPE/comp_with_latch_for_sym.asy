@@ -1,0 +1,24 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -112 -108 -112 116 2
+LINE Normal -112 116 176 0 2
+LINE Normal 176 0 -112 -108 2
+LINE Normal -112 -108 -112 116 2
+LINE Normal -112 116 176 0 2
+LINE Normal 176 0 -112 -108 2
+LINE Normal -112 -108 -112 116 2
+PIN -112 -32 LEFT 8
+PINATTR PinName clk
+PINATTR SpiceOrder 1
+PIN -112 0 LEFT 8
+PINATTR PinName Vin_n
+PINATTR SpiceOrder 2
+PIN -112 32 LEFT 8
+PINATTR PinName Vin_p
+PINATTR SpiceOrder 3
+PIN 128 -16 RIGHT 8
+PINATTR PinName Vout_n_f
+PINATTR SpiceOrder 4
+PIN 128 16 RIGHT 8
+PINATTR PinName Vout_p_f
+PINATTR SpiceOrder 5
